@@ -15,7 +15,7 @@ class Test_Login:
     password=ReadConfig.get_password()
     baseurl=ReadConfig.get_baseurl()
     
-    @pytest.mark.sanity()
+    @pytest.mark.sanity
     def test_login(self,setup):
         self.driver=setup
         self.logger.info("----Application Launched-----")

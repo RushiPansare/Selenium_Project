@@ -30,5 +30,3 @@ class LoginPage:
             
         except:
             return None 
-            
-    

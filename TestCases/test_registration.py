@@ -13,7 +13,7 @@ class TestRegister:
     baseurl=ReadConfig.get_baseurl()
     logger=LogGen.loggen()  #calling loggen method to genrate logs 
    
-    @pytest.mark.regression()
+    @pytest.mark.regression
     @pytest.mark.sanity
     def test_register(self,setup):
         self.baseurl="http://localhost:5173/"  
