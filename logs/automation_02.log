@@ -1,0 +1,100 @@
+12/15/2026 08:29:23 PM: INFO: ====== WebDriver manager ======
+12/15/2026 08:29:23 PM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe] found in cache by browser version
+12/15/2026 08:29:25 PM: INFO: ----Application Launched-----
+12/15/2026 08:29:26 PM: INFO: ---click on login button-----
+12/15/2026 08:29:26 PM: INFO: ----Entering all login credentails----
+12/15/2026 08:29:27 PM: INFO: ----User logined successfully -----
+12/15/2026 08:29:33 PM: INFO: ====== WebDriver manager ======
+12/15/2026 08:29:34 PM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe] found in cache by browser version
+12/15/2026 08:29:36 PM: INFO: Test registration started 
+12/15/2026 08:29:39 PM: INFO: Entering Details for registeration        
+12/15/2026 11:50:38 PM: INFO: ====== WebDriver manager ======
+12/15/2026 11:50:41 PM: INFO: Get LATEST chromedriver version for google-chrome
+12/15/2026 11:50:41 PM: INFO: There is no [win64] chromedriver "159.0.8154.59" for browser google-chrome "159.0.8154" in cache
+12/15/2026 11:50:42 PM: INFO: There is no [win64] chromedriver "159.0.8154.59" for browser google-chrome "159.0.8154" in cache
+12/15/2026 11:50:42 PM: INFO: Get LATEST chromedriver version for google-chrome
+12/15/2026 11:50:43 PM: INFO: WebDriver version 159.0.8154.59 selected
+12/15/2026 11:50:43 PM: INFO: Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.59/win64/chromedriver-win64.zip
+12/15/2026 11:50:43 PM: INFO: About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.59/win64/chromedriver-win64.zip
+12/15/2026 11:50:43 PM: INFO: Driver downloading response is 200
+12/15/2026 11:50:47 PM: INFO: Driver has been saved in cache [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.59]
+12/15/2026 11:50:48 PM: INFO: **** Starting test_003_login_Datadriven *******
+12/15/2026 11:52:03 PM: INFO: ====== WebDriver manager ======
+12/15/2026 11:52:04 PM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.59\chromedriver-win64/chromedriver.exe] found in cache by browser version
+12/15/2026 11:52:05 PM: INFO: **** Starting test_003_login_Datadriven *******
+12/15/2026 11:55:34 PM: INFO: ====== WebDriver manager ======
+12/15/2026 11:55:35 PM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.59\chromedriver-win64/chromedriver.exe] found in cache by browser version
+12/15/2026 11:55:38 PM: INFO: **** Starting test_003_login_Datadriven *******
+12/15/2026 11:58:51 PM: INFO: ====== WebDriver manager ======
+12/15/2026 11:58:52 PM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.59\chromedriver-win64/chromedriver.exe] found in cache by browser version
+12/15/2026 11:58:53 PM: INFO: **** Starting test_003_login_Datadriven *******
+12/16/2026 12:03:40 AM: INFO: ====== WebDriver manager ======
+12/16/2026 12:03:42 AM: INFO: Get LATEST chromedriver version for google-chrome
+12/16/2026 12:03:43 AM: INFO: Get LATEST chromedriver version for google-chrome
+12/16/2026 12:03:43 AM: INFO: WebDriver version 159.0.8154.59 selected
+12/16/2026 12:03:43 AM: INFO: Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.59/win64/chromedriver-win64.zip
+12/16/2026 12:03:43 AM: INFO: About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.59/win64/chromedriver-win64.zip
+12/16/2026 12:03:44 AM: INFO: Driver downloading response is 200
+12/16/2026 12:03:47 AM: INFO: Driver has been saved in cache [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.59]
+12/16/2026 12:03:48 AM: INFO: **** Starting test_003_login_Datadriven *******
+12/16/2026 12:07:04 AM: INFO: ====== WebDriver manager ======
+12/16/2026 12:07:05 AM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.59\chromedriver.exe] found in cache by browser version
+12/16/2026 12:07:07 AM: INFO: **** Starting test_003_login_Datadriven *******
+12/16/2026 12:07:31 AM: INFO: ====== WebDriver manager ======
+12/16/2026 12:07:32 AM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.59\chromedriver.exe] found in cache by browser version
+12/16/2026 12:07:35 AM: INFO: **** Starting test_003_login_Datadriven *******
+12/16/2026 12:17:54 AM: INFO: ====== WebDriver manager ======
+12/16/2026 12:17:55 AM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.59\chromedriver.exe] found in cache by browser version
+12/16/2026 12:17:57 AM: INFO: ----Application Launched-----
+12/16/2026 12:17:59 AM: INFO: ---click on login button-----
+12/16/2026 12:17:59 AM: INFO: ----Entering all login credentails----
+12/16/2026 12:18:00 AM: INFO: ----User logined successfully -----
+12/16/2026 12:19:23 AM: INFO: ====== WebDriver manager ======
+12/16/2026 12:19:24 AM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.59\chromedriver.exe] found in cache by browser version
+12/16/2026 12:19:25 AM: INFO: ----Application Launched-----
+12/16/2026 12:19:27 AM: INFO: ---click on login button-----
+12/16/2026 12:19:27 AM: INFO: ----Entering all login credentails----
+12/16/2026 12:19:28 AM: INFO: ----User logined successfully -----
+12/16/2026 12:20:14 AM: INFO: ====== WebDriver manager ======
+12/16/2026 12:20:16 AM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.59\chromedriver.exe] found in cache by browser version
+12/16/2026 12:20:18 AM: INFO: ----Application Launched-----
+12/16/2026 12:20:20 AM: INFO: ---click on login button-----
+12/16/2026 12:20:20 AM: INFO: ----Entering all login credentails----
+12/16/2026 12:20:21 AM: INFO: ----User logined successfully -----
+12/16/2026 12:21:23 AM: INFO: ====== WebDriver manager ======
+12/16/2026 12:21:23 AM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.59\chromedriver.exe] found in cache by browser version
+12/16/2026 12:21:25 AM: INFO: ----Application Launched-----
+12/16/2026 12:21:26 AM: INFO: ---click on login button-----
+12/16/2026 12:21:27 AM: INFO: ----Entering all login credentails----
+12/16/2026 12:21:57 AM: INFO: ====== WebDriver manager ======
+12/16/2026 12:21:58 AM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.59\chromedriver.exe] found in cache by browser version
+12/16/2026 12:21:59 AM: INFO: ----Application Launched-----
+12/16/2026 12:22:02 AM: INFO: ---click on login button-----
+12/16/2026 12:22:02 AM: INFO: ----Entering all login credentails----
+12/16/2026 12:22:04 AM: INFO: ----User logined successfully -----
+12/16/2026 12:23:52 AM: INFO: ====== WebDriver manager ======
+12/16/2026 12:23:53 AM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.59\chromedriver.exe] found in cache by browser version
+12/16/2026 12:23:54 AM: INFO: ----Application Launched-----
+12/16/2026 12:23:57 AM: INFO: ---click on login button-----
+12/16/2026 12:23:57 AM: INFO: ----Entering all login credentails----
+12/16/2026 12:24:00 AM: INFO: ----User logined successfully -----
+12/16/2026 12:25:27 AM: INFO: ====== WebDriver manager ======
+12/16/2026 12:25:28 AM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.59\chromedriver.exe] found in cache by browser version
+12/16/2026 12:25:32 AM: INFO: ----Application Launched-----
+12/16/2026 12:25:34 AM: INFO: ---click on login button-----
+12/16/2026 12:25:34 AM: INFO: ----Entering all login credentails----
+12/16/2026 12:25:37 AM: INFO: ----User logined successfully -----
+12/16/2026 12:31:47 AM: INFO: ====== WebDriver manager ======
+12/16/2026 12:31:48 AM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.59\chromedriver.exe] found in cache by browser version
+12/16/2026 12:31:49 AM: INFO: Test registration started 
+12/16/2026 12:31:53 AM: INFO: Entering Details for registeration        
+12/16/2026 12:32:23 AM: INFO: ====== WebDriver manager ======
+12/16/2026 12:32:24 AM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.59\chromedriver.exe] found in cache by browser version
+12/16/2026 12:32:26 AM: INFO: ----Application Launched-----
+12/16/2026 12:32:27 AM: INFO: ---click on login button-----
+12/16/2026 12:32:27 AM: INFO: ----Entering all login credentails----
+12/16/2026 12:32:30 AM: INFO: ----User logined successfully -----
+12/16/2026 12:32:35 AM: INFO: ====== WebDriver manager ======
+12/16/2026 12:32:36 AM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.59\chromedriver.exe] found in cache by browser version
+12/16/2026 12:32:38 AM: INFO: Test registration started 
+12/16/2026 12:32:42 AM: INFO: Entering Details for registeration        

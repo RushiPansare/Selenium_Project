@@ -1,0 +1,91 @@
+12/14/2026 11:03:26 PM: INFO: ====== WebDriver manager ======
+12/14/2026 11:03:27 PM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe] found in cache by browser version
+12/14/2026 11:03:27 PM: DEBUG: Skipping Selenium Manager; path to chrome driver specified in Service class: C:\Users\rushi\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe
+12/14/2026 11:03:27 PM: DEBUG: Started executable: `C:\Users\rushi\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe` in a child process with pid: 19312 using 0 to output -3
+12/14/2026 11:03:27 PM: DEBUG: POST http://localhost:60820/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'goog:chromeOptions': {'extensions': [], 'args': []}}}}
+12/14/2026 11:03:27 PM: DEBUG: Starting new HTTP connection (1): localhost:60820
+12/14/2026 11:03:28 PM: DEBUG: http://localhost:60820 "POST /session HTTP/1.1" 200 0
+12/14/2026 11:03:28 PM: DEBUG: Remote response: status=200 | data={"value":{"capabilities":{"acceptInsecureCerts":false,"browserName":"chrome","browserVersion":"158.0.8127.109","chrome":{"chromedriverVersion":"158.0.8127.107 (03768130ff041b65ae5b9ec12e4f1902756ffb44-refs/branch-heads/8127@{#2963})","userDataDir":"C:\\Users\\rushi\\AppData\\Local\\Temp\\scoped_dir19312_1308932587"},"fedcm:accounts":true,"goog:chromeOptions":{"debuggerAddress":"localhost:60823"},"goog:processID":19508,"networkConnectionEnabled":false,"pageLoadStrategy":"normal","platformName":"windows","proxy":{},"setWindowRect":true,"strictFileInteractability":false,"timeouts":{"implicit":0,"pageLoad":300000,"script":30000},"unhandledPromptBehavior":"dismiss and notify","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36","webauthn:extension:cmtgKey":true,"webauthn:extension:credBlob":true,"webauthn:extension:largeBlob":true,"webauthn:extension:minPinLength":true,"webauthn:extension:prf":true,"webauthn:virtualAuthenticators":true},"sessionId":"fe3d37bd7b0b3da79abbacce9fd78f4a"}} | headers=HTTPHeaderDict({'Content-Length': '1067', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+12/14/2026 11:03:28 PM: DEBUG: Finished Request
+12/14/2026 11:03:28 PM: DEBUG: **** test_001 test_registeration started
+12/14/2026 11:03:28 PM: DEBUG: POST http://localhost:60820/session/fe3d37bd7b0b3da79abbacce9fd78f4a/url {'url': 'http://localhost:5173/'}
+12/14/2026 11:03:29 PM: DEBUG: http://localhost:60820 "POST /session/fe3d37bd7b0b3da79abbacce9fd78f4a/url HTTP/1.1" 200 0
+12/14/2026 11:03:29 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+12/14/2026 11:03:29 PM: DEBUG: Finished Request
+12/14/2026 11:03:29 PM: DEBUG: POST http://localhost:60820/session/fe3d37bd7b0b3da79abbacce9fd78f4a/window/maximize {}
+12/14/2026 11:03:29 PM: DEBUG: http://localhost:60820 "POST /session/fe3d37bd7b0b3da79abbacce9fd78f4a/window/maximize HTTP/1.1" 200 0
+12/14/2026 11:03:29 PM: DEBUG: Remote response: status=200 | data={"value":{"height":832,"width":1552,"x":-7,"y":-7}} | headers=HTTPHeaderDict({'Content-Length': '51', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+12/14/2026 11:03:29 PM: DEBUG: Finished Request
+12/14/2026 11:03:29 PM: DEBUG: **** Launching application **
+12/14/2026 11:03:31 PM: DEBUG: POST http://localhost:60820/session/fe3d37bd7b0b3da79abbacce9fd78f4a/element {'using': 'link text', 'value': 'Register'}
+12/14/2026 11:03:31 PM: DEBUG: http://localhost:60820 "POST /session/fe3d37bd7b0b3da79abbacce9fd78f4a/element HTTP/1.1" 200 0
+12/14/2026 11:03:31 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.1EF3D00C3845B9D601C7DFD1C7F667E0.d.A751EFE02F39A76943F9586B9E78C3F3.e.24"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+12/14/2026 11:03:31 PM: DEBUG: Finished Request
+12/14/2026 11:03:31 PM: DEBUG: POST http://localhost:60820/session/fe3d37bd7b0b3da79abbacce9fd78f4a/element/f.1EF3D00C3845B9D601C7DFD1C7F667E0.d.A751EFE02F39A76943F9586B9E78C3F3.e.24/click {}
+12/14/2026 11:03:31 PM: DEBUG: http://localhost:60820 "POST /session/fe3d37bd7b0b3da79abbacce9fd78f4a/element/f.1EF3D00C3845B9D601C7DFD1C7F667E0.d.A751EFE02F39A76943F9586B9E78C3F3.e.24/click HTTP/1.1" 200 0
+12/14/2026 11:03:31 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+12/14/2026 11:03:31 PM: DEBUG: Finished Request
+12/14/2026 11:03:31 PM: DEBUG: clicking on register button
+12/14/2026 11:03:31 PM: INFO: Entering Details for registeration        
+12/14/2026 11:03:31 PM: DEBUG: POST http://localhost:60820/session/fe3d37bd7b0b3da79abbacce9fd78f4a/element {'using': 'xpath', 'value': "//*[@id='root']/div[1]/main/form/input[1]"}
+12/14/2026 11:03:31 PM: DEBUG: http://localhost:60820 "POST /session/fe3d37bd7b0b3da79abbacce9fd78f4a/element HTTP/1.1" 200 0
+12/14/2026 11:03:31 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.1EF3D00C3845B9D601C7DFD1C7F667E0.d.A751EFE02F39A76943F9586B9E78C3F3.e.233"}} | headers=HTTPHeaderDict({'Content-Length': '127', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+12/14/2026 11:03:31 PM: DEBUG: Finished Request
+12/14/2026 11:03:31 PM: DEBUG: POST http://localhost:60820/session/fe3d37bd7b0b3da79abbacce9fd78f4a/element/f.1EF3D00C3845B9D601C7DFD1C7F667E0.d.A751EFE02F39A76943F9586B9E78C3F3.e.233/value {'text': 'sudhirmanhe', 'value': ['s', 'u', 'd', 'h', 'i', 'r', 'm', 'a', 'n', 'h', 'e']}
+12/14/2026 11:03:31 PM: DEBUG: http://localhost:60820 "POST /session/fe3d37bd7b0b3da79abbacce9fd78f4a/element/f.1EF3D00C3845B9D601C7DFD1C7F667E0.d.A751EFE02F39A76943F9586B9E78C3F3.e.233/value HTTP/1.1" 200 0
+12/14/2026 11:03:31 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+12/14/2026 11:03:31 PM: DEBUG: Finished Request
+12/14/2026 11:03:31 PM: DEBUG: POST http://localhost:60820/session/fe3d37bd7b0b3da79abbacce9fd78f4a/element {'using': 'xpath', 'value': "//*[@id='root']/div[1]/main/form/input[2]"}
+12/14/2026 11:03:31 PM: DEBUG: http://localhost:60820 "POST /session/fe3d37bd7b0b3da79abbacce9fd78f4a/element HTTP/1.1" 200 0
+12/14/2026 11:03:31 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.1EF3D00C3845B9D601C7DFD1C7F667E0.d.A751EFE02F39A76943F9586B9E78C3F3.e.236"}} | headers=HTTPHeaderDict({'Content-Length': '127', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+12/14/2026 11:03:31 PM: DEBUG: Finished Request
+12/14/2026 11:03:31 PM: DEBUG: POST http://localhost:60820/session/fe3d37bd7b0b3da79abbacce9fd78f4a/element/f.1EF3D00C3845B9D601C7DFD1C7F667E0.d.A751EFE02F39A76943F9586B9E78C3F3.e.236/value {'text': 'mka7iel1@gmail.com', 'value': ['m', 'k', 'a', '7', 'i', 'e', 'l', '1', '@', 'g', 'm', 'a', 'i', 'l', '.', 'c', 'o', 'm']}
+12/14/2026 11:03:31 PM: DEBUG: http://localhost:60820 "POST /session/fe3d37bd7b0b3da79abbacce9fd78f4a/element/f.1EF3D00C3845B9D601C7DFD1C7F667E0.d.A751EFE02F39A76943F9586B9E78C3F3.e.236/value HTTP/1.1" 200 0
+12/14/2026 11:03:31 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+12/14/2026 11:03:31 PM: DEBUG: Finished Request
+12/14/2026 11:03:31 PM: DEBUG: POST http://localhost:60820/session/fe3d37bd7b0b3da79abbacce9fd78f4a/element {'using': 'xpath', 'value': "//*[@id='root']/div[1]/main/form/div/input"}
+12/14/2026 11:03:31 PM: DEBUG: http://localhost:60820 "POST /session/fe3d37bd7b0b3da79abbacce9fd78f4a/element HTTP/1.1" 200 0
+12/14/2026 11:03:31 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.1EF3D00C3845B9D601C7DFD1C7F667E0.d.A751EFE02F39A76943F9586B9E78C3F3.e.237"}} | headers=HTTPHeaderDict({'Content-Length': '127', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+12/14/2026 11:03:31 PM: DEBUG: Finished Request
+12/14/2026 11:03:31 PM: DEBUG: POST http://localhost:60820/session/fe3d37bd7b0b3da79abbacce9fd78f4a/element/f.1EF3D00C3845B9D601C7DFD1C7F667E0.d.A751EFE02F39A76943F9586B9E78C3F3.e.237/value {'text': 'Sudhimane@63737', 'value': ['S', 'u', 'd', 'h', 'i', 'm', 'a', 'n', 'e', '@', '6', '3', '7', '3', '7']}
+12/14/2026 11:03:31 PM: DEBUG: http://localhost:60820 "POST /session/fe3d37bd7b0b3da79abbacce9fd78f4a/element/f.1EF3D00C3845B9D601C7DFD1C7F667E0.d.A751EFE02F39A76943F9586B9E78C3F3.e.237/value HTTP/1.1" 200 0
+12/14/2026 11:03:31 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+12/14/2026 11:03:31 PM: DEBUG: Finished Request
+12/14/2026 11:03:31 PM: DEBUG: POST http://localhost:60820/session/fe3d37bd7b0b3da79abbacce9fd78f4a/element {'using': 'xpath', 'value': "//*[@id='root']/div[1]/main/form/button"}
+12/14/2026 11:03:31 PM: DEBUG: http://localhost:60820 "POST /session/fe3d37bd7b0b3da79abbacce9fd78f4a/element HTTP/1.1" 200 0
+12/14/2026 11:03:31 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.1EF3D00C3845B9D601C7DFD1C7F667E0.d.A751EFE02F39A76943F9586B9E78C3F3.e.239"}} | headers=HTTPHeaderDict({'Content-Length': '127', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+12/14/2026 11:03:31 PM: DEBUG: Finished Request
+12/14/2026 11:03:31 PM: DEBUG: POST http://localhost:60820/session/fe3d37bd7b0b3da79abbacce9fd78f4a/element/f.1EF3D00C3845B9D601C7DFD1C7F667E0.d.A751EFE02F39A76943F9586B9E78C3F3.e.239/click {}
+12/14/2026 11:03:31 PM: DEBUG: http://localhost:60820 "POST /session/fe3d37bd7b0b3da79abbacce9fd78f4a/element/f.1EF3D00C3845B9D601C7DFD1C7F667E0.d.A751EFE02F39A76943F9586B9E78C3F3.e.239/click HTTP/1.1" 200 0
+12/14/2026 11:03:31 PM: DEBUG: Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+12/14/2026 11:03:31 PM: DEBUG: Finished Request
+12/14/2026 11:03:35 PM: DEBUG: POST http://localhost:60820/session/fe3d37bd7b0b3da79abbacce9fd78f4a/element {'using': 'xpath', 'value': "//*[@id='root']/div[1]/main/form/h2"}
+12/14/2026 11:03:35 PM: DEBUG: http://localhost:60820 "POST /session/fe3d37bd7b0b3da79abbacce9fd78f4a/element HTTP/1.1" 200 0
+12/14/2026 11:03:35 PM: DEBUG: Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.1EF3D00C3845B9D601C7DFD1C7F667E0.d.A751EFE02F39A76943F9586B9E78C3F3.e.263"}} | headers=HTTPHeaderDict({'Content-Length': '127', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+12/14/2026 11:03:35 PM: DEBUG: Finished Request
+12/14/2026 11:03:35 PM: DEBUG: GET http://localhost:60820/session/fe3d37bd7b0b3da79abbacce9fd78f4a/element/f.1EF3D00C3845B9D601C7DFD1C7F667E0.d.A751EFE02F39A76943F9586B9E78C3F3.e.263/text {}
+12/14/2026 11:03:35 PM: DEBUG: http://localhost:60820 "GET /session/fe3d37bd7b0b3da79abbacce9fd78f4a/element/f.1EF3D00C3845B9D601C7DFD1C7F667E0.d.A751EFE02F39A76943F9586B9E78C3F3.e.263/text HTTP/1.1" 200 0
+12/14/2026 11:03:35 PM: DEBUG: Remote response: status=200 | data={"value":"Login"} | headers=HTTPHeaderDict({'Content-Length': '17', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+12/14/2026 11:03:35 PM: DEBUG: Finished Request
+12/14/2026 11:03:35 PM: DEBUG: DELETE http://localhost:60820/session/fe3d37bd7b0b3da79abbacce9fd78f4a/window {}
+12/14/2026 11:03:36 PM: DEBUG: http://localhost:60820 "DELETE /session/fe3d37bd7b0b3da79abbacce9fd78f4a/window HTTP/1.1" 200 0
+12/14/2026 11:03:36 PM: DEBUG: Remote response: status=200 | data={"value":[]} | headers=HTTPHeaderDict({'Content-Length': '12', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+12/14/2026 11:03:36 PM: DEBUG: Finished Request
+12/14/2026 11:03:36 PM: DEBUG: **** test_001 test_registeration passed
+12/14/2026 11:14:32 PM: INFO: ====== WebDriver manager ======
+12/14/2026 11:14:33 PM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe] found in cache by browser version
+12/14/2026 11:14:33 PM: INFO: Test registration started 
+12/14/2026 11:15:22 PM: INFO: ====== WebDriver manager ======
+12/14/2026 11:15:22 PM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe] found in cache by browser version
+12/14/2026 11:15:22 PM: DEBUG: Skipping Selenium Manager; path to chrome driver specified in Service class: C:\Users\rushi\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe
+12/14/2026 11:15:23 PM: DEBUG: Started executable: `C:\Users\rushi\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe` in a child process with pid: 2456 using 0 to output -3
+12/14/2026 11:15:23 PM: DEBUG: POST http://localhost:53694/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'goog:chromeOptions': {'extensions': [], 'args': []}}}}
+12/14/2026 11:15:23 PM: DEBUG: Starting new HTTP connection (1): localhost:53694
+12/14/2026 11:15:23 PM: DEBUG: http://localhost:53694 "POST /session HTTP/1.1" 200 0
+12/14/2026 11:15:23 PM: DEBUG: Remote response: status=200 | data={"value":{"capabilities":{"acceptInsecureCerts":false,"browserName":"chrome","browserVersion":"158.0.8127.109","chrome":{"chromedriverVersion":"158.0.8127.107 (03768130ff041b65ae5b9ec12e4f1902756ffb44-refs/branch-heads/8127@{#2963})","userDataDir":"C:\\Users\\rushi\\AppData\\Local\\Temp\\scoped_dir2456_745614597"},"fedcm:accounts":true,"goog:chromeOptions":{"debuggerAddress":"localhost:53697"},"goog:processID":17468,"networkConnectionEnabled":false,"pageLoadStrategy":"normal","platformName":"windows","proxy":{},"setWindowRect":true,"strictFileInteractability":false,"timeouts":{"implicit":0,"pageLoad":300000,"script":30000},"unhandledPromptBehavior":"dismiss and notify","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36","webauthn:extension:cmtgKey":true,"webauthn:extension:credBlob":true,"webauthn:extension:largeBlob":true,"webauthn:extension:minPinLength":true,"webauthn:extension:prf":true,"webauthn:virtualAuthenticators":true},"sessionId":"5cc8c0f64a8cbde9e2ad8621ec2e26eb"}} | headers=HTTPHeaderDict({'Content-Length': '1065', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+12/14/2026 11:15:23 PM: DEBUG: Finished Request
+12/14/2026 11:15:23 PM: INFO: Test registration started 
+12/14/2026 11:16:28 PM: INFO: ====== WebDriver manager ======
+12/14/2026 11:16:29 PM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe] found in cache by browser version
+12/14/2026 11:16:30 PM: INFO: Test registration started 
+12/14/2026 11:16:33 PM: INFO: Entering Details for registeration        
