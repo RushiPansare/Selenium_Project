@@ -35,7 +35,7 @@ class Test_Login:
         self.confirm=self.loginpageobj.login_confirm()
         
         if self.confirm=="Fresh Fruits":
-            self.driver.close()
+            self.driver.quit()
             assert True ,"Login successful"
         else:
             self.driver.quit()

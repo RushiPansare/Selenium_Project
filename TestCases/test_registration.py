@@ -39,13 +39,13 @@ class TestRegister:
         
         self.confirm=self.reg.confirmation_message()
         if self.confirm=="Login":
-            self.driver.close()
+            self.driver.quit()
             self.logger.debug("**** test_001 test_registeration completed")
             assert True ,"Registration successful"
         else:
             #caputring screenshot of failured test Cases 
             self.driver.save_screenshot(os.path.abspath(os.curdir)+"\\Screenshots\\"+"test1_register.png")
-            self.driver.close()
+            self.driver.quit()
             self.logger.debug("**** test_001 test_registeration failed")
             assert False ,"Registration Failed"
             self.logger.info("**** test_001 test_registeration completed")

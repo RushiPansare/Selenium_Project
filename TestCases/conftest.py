@@ -25,6 +25,11 @@ def setup(browser):
         driver = webdriver.Chrome(service=ChromeService(ChromeDriverManager().install()))
         print("Chrome browser launching.....")
     return driver
+     
+    # yield
+    # driver.close()
+
+
 
 
 # Below are predefined methods used to run browsers through command-line arguments
