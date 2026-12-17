@@ -20,3 +20,13 @@ class ReadConfig:
     def get_password():
         password=config.get('commonInfo','password')
         return password
+    
+    @staticmethod
+    def get_admin_emial():
+        admin_email=config.get('commonInfo','admin_email')
+        return admin_email
+        
+    @staticmethod
+    def get_admin_password():
+        admin_password=config.get('commonInfo','admin_password')
+        return admin_password
