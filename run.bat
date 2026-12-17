@@ -1,1 +1,1 @@
-pytest -v -s TestCases -m "sanity"
+pytest -v -s 
