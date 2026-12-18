@@ -6,7 +6,7 @@ class LogGen():
     @staticmethod
     def loggen():
 
-        path = os.path.abspath(os.curdir) + '\\Logs\\automation_02.log'
+        path = os.path.abspath(os.curdir) + '\\Logs\\automation_03.log'
 
         os.makedirs(os.path.dirname(path), exist_ok=True)
 
