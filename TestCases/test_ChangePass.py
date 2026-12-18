@@ -33,7 +33,7 @@ class Test_ChangePass:
         time.sleep(2)
         self.rege_obj.click_register_butt()
     
-        time.sleep(2)
+        time.sleep(3)
         self.login_obj=LoginPage(self.driver)
         self.login_obj.set_email(self.ran_email)
         self.login_obj.set_password(self.ran_pass)
