@@ -16,6 +16,7 @@ def setup(browser):
     if browser == "edge":
         driver = webdriver.Edge(service=EdgeService(EdgeChromiumDriverManager().install()))
         print("Edge Browser Launching")
+    
 
     elif browser == "firefox":
         driver = webdriver.Firefox(service=FirefoxService(GeckoDriverManager().install()))
@@ -24,11 +25,11 @@ def setup(browser):
     else:
         driver = webdriver.Chrome(service=ChromeService(ChromeDriverManager().install()))
         print("Chrome browser launching.....")
-    return driver
+    yield driver   #it is returning driver also 
+    driver.quit() 
+        
      
-    # yield
-    # driver.close()
-
+ 
 
 
 

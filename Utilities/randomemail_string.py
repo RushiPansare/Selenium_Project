@@ -34,3 +34,8 @@ def random_new_password():
         ''.join(random.choices(string.ascii_letters + string.digits + "!@#$%", k=5))
     )
     return ''.join(random.sample(chars, len(chars)))
+
+#Below  method for only dropdown 
+def random_number():
+    num=random.randint(0,4)
+    return num

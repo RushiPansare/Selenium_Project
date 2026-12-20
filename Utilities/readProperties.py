@@ -30,3 +30,41 @@ class ReadConfig:
     def get_admin_password():
         admin_password=config.get('commonInfo','admin_password')
         return admin_password
+    
+    @staticmethod
+    def get_fruit_name():
+        fruit_name=config.get('commonInfo','fruit_name')
+        return fruit_name
+    
+    @staticmethod
+    def get_description():
+        desc=config.get('commonInfo','Description')
+        return desc 
+    
+    @staticmethod
+    def get_price():
+        price=config.get('commonInfo','price')
+        return price 
+    
+    
+    @staticmethod
+    def get_discount():
+        discount=config.get('commonInfo','Discount')
+        return discount
+    
+    @staticmethod
+    def get_stock():
+        stock=config.get('commonInfo','stock')
+        return stock
+    
+    
+    @staticmethod
+    def get_filepath():
+        path=config.get('commonInfo','filepath')
+        return path 
+    
+    @staticmethod
+    def get_fruits_name():
+        fruits_name=config.get('commonInfo','fruits_name')
+        return fruits_name.split(',')
+
