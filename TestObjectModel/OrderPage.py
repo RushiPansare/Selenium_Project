@@ -10,7 +10,7 @@ class OrederPage:
     shipped_butt_xpath="//*[@id='root']/div[1]/main/div/div/div[2]/div[2]/button[4]"
     deliverd_butt_xpath="//*[@id='root']/div[1]/main/div/div/div[2]/div[2]/button[5]"
     cancelled_butt_xpath="//*[@id='root']/div[1]/main/div/div/div[2]/div[2]/button[6]"
-    txt_xpath="//*[@id='root']/div[1]/main/div/div/div[2]/p"
+    txt_xpath="//*[@id='root']/div[1]/main/div/div/div[2]/div[3]/table/tbody/tr[1]/td[6]/span"
     
     def __init__(self,driver):
         self.driver=driver
