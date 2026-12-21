@@ -384,3 +384,12 @@
 12/20/2026 10:47:29 PM: INFO: ----usre downloaded reciept---
 12/20/2026 10:47:35 PM: WARNING: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=63042): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/66183927d4728ae494370fabf5829e7d
 12/20/2026 10:47:39 PM: WARNING: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=63042): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/66183927d4728ae494370fabf5829e7d
+12/21/2026 10:51:09 PM: INFO: ====== WebDriver manager ======
+12/21/2026 10:51:10 PM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.112\chromedriver-win64/chromedriver.exe] found in cache by browser version
+12/21/2026 10:51:12 PM: INFO: ----Application Launched-----
+12/21/2026 10:51:15 PM: INFO: ---click on login button-----
+12/21/2026 10:51:17 PM: INFO: ----Entering all login credentails----
+12/21/2026 10:51:20 PM: INFO: ----User logined successfully -----
+12/21/2026 10:51:30 PM: WARNING: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=65178): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/723c18df1209ba76c9c785a664ef954f
+12/21/2026 10:51:34 PM: WARNING: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=65178): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/723c18df1209ba76c9c785a664ef954f
+12/21/2026 10:51:38 PM: WARNING: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=65178): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/723c18df1209ba76c9c785a664ef954f
