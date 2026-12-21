@@ -24,27 +24,20 @@ class Test_wrongpass:
         time.sleep(2)
         
         self.home_obj=Home(self.driver)
-        self.home_obj.click_register()
-        
-        self.reg_obj=Register(self.driver)
-        self.reg_obj.set_fullname(self.name)
-        self.reg_obj.set_emailID(self.email)
-        self.reg_obj.set_password(self.passw+"99")     #login with valid email and wrong pass
-        time.sleep(1)
-        self.reg_obj.click_register_butt()
-        time.sleep(4)
+        self.home_obj.click_login_button()
+    
         
         login_obj=LoginPage(self.driver)
         time.sleep(1)
         login_obj.set_email(self.email)
         time.sleep(1)
-        login_obj.set_password(self.passw)
+        login_obj.set_password(self.passw+"22")
         time.sleep(1)
         login_obj.click_login()
         time.sleep(2)
         
         wron_obj=Wrong_Cred(self.driver)
-        self.mess=wron_obj.confirm_wrongpass()
+        self.mess=wron_obj.confirm_empty_pass()
         time.sleep(2)
         assert self.mess==True 
         

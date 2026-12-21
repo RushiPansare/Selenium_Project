@@ -5,7 +5,6 @@ import pytest
 import time 
 from TestObjectModel.HomePage import Home
 from TestObjectModel.loginpage import LoginPage
-from TestObjectModel.RegistrationPage import Register
 from TestObjectModel.wrongcredloginPage import Wrong_Cred
 from Utilities.readProperties import ReadConfig
 from Utilities import randomemail_string
@@ -13,9 +12,8 @@ from Utilities import randomemail_string
 class Test_wronEmail:
     
     baseurl=ReadConfig.get_baseurl()
-    name=randomemail_string.random_name()
-    email=randomemail_string.random_email_genrator()
-    passw=randomemail_string.random_password()
+    email=ReadConfig.get_email()
+    passw=ReadConfig.get_password()
     
     
     
@@ -26,15 +24,7 @@ class Test_wronEmail:
         time.sleep(2)
         
         self.home_obj=Home(self.driver)
-        self.home_obj.click_register()
-        
-        self.reg_obj=Register(self.driver)
-        self.reg_obj.set_fullname(self.name)
-        self.reg_obj.set_emailID(self.email)
-        self.reg_obj.set_password(self.passw)     #login with invalid email and valid pass
-        time.sleep(1)
-        self.reg_obj.click_register_butt()
-        time.sleep(4)
+        self.home_obj.click_login_button()
         
         login_obj=LoginPage(self.driver)
         time.sleep(1)
