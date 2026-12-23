@@ -8,6 +8,7 @@ class LoginPage:
     txt_pass_xpath="//*[@id='root']/div[1]/main/form/div/input"
     butt_login_xpath="//*[@id='root']/div[1]/main/form/button"
     txt_titlepage_xpath="//*[@id='root']/div[1]/main/div/div[1]/h2"
+    pass_mess_xapth="//*[@id='root']/div[1]/main/form/p[2]"  #at least one uppercase contain message xpath
     
     def __init__(self,driver):
         self.driver=driver
@@ -30,3 +31,12 @@ class LoginPage:
             
         except:
             return None 
+    
+    def passmess_confirm(self):
+            self.mess=self.driver.find_element(By.XPATH,self.pass_mess_xapth).is_displayed()
+            print(self.mess)
+            return self.mess
+
+        
+        
+    

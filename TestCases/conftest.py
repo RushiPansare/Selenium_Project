@@ -26,7 +26,7 @@ def setup(browser):
         driver = webdriver.Chrome(service=ChromeService(ChromeDriverManager().install()))
         print("Chrome browser launching.....")
     yield driver   #it is returning driver also 
-    driver.quit() 
+    driver.quit()       
         
      
  

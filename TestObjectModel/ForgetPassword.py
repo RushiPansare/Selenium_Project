@@ -9,6 +9,7 @@ class ForgetPassword:
     regpass_confirm_xpath="//input[@placeholder='Confirm new password']"
     updatepass_xpath="//*[@id='root']/div[1]/main/form/button"
     update_done_mess_xpath="//*[@id='root']/div[1]/main/div/h2"
+    password_not_match_txt="//*[@id='root']/div[1]/main/form/p[2]"
     
     
     def __init__(self,driver):
@@ -31,6 +32,14 @@ class ForgetPassword:
     
     def confirm(self):
         return self.driver.find_element(By.XPATH,self.update_done_mess_xpath).text 
+    
+    def confirm_mismatch_pass(self):
+        try:
+            self.mess=self.driver.find_element(By.XPATH,self.password_not_match_txt).text
+            print(self.mess)
+            return self.mess
+        except:
+           return None 
         
         
     
