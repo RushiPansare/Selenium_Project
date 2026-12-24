@@ -31,7 +31,6 @@ class changepassword:
         self.driver.find_element(By.XPATH,self.new_pass_txt_xpath).send_keys(newpass)
     
     def enter_confirm_pass(self,confirm_passs):
-            # WebDriverWait(self.driver, 10).until(EC.visibility_of_element_located((By.XPATH, self.confirmation_xpath))).send_keys(confirm_pass)
         self.driver.find_element(By.XPATH,self.confirm_pass_txt_xpath).send_keys(confirm_passs)
     
     def click_changepass(self):
