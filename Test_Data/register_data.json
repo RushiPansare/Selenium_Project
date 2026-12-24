@@ -1,0 +1,59 @@
+[
+
+    {
+        "fullname":"",
+         "email":"virat@gmail.com",
+         "password":"Virat@5360",
+         "expected":"failure" 
+    },
+    {
+         "fullname":"Virat Kholi",
+         "email":"",
+         "password":"Virat@5360",
+         "expected":"failure"
+    },
+    {
+         "fullname":"Virat Kholi",
+         "email":"virat@gmail.com",
+         "password":"",
+         "expected":"failure"
+    },
+    {
+         "fullname":"",
+         "email":"",
+         "password":"",
+         "expected":"failure"
+    },
+    {
+         "fullname":"Virat Kholi",
+         "email":"virat@gmail.com",
+         "password":"VIRAT@5360",
+         "expected":"failure"
+    },
+    {
+       "fullname":"Virat Kholi",
+         "email":"virat@gmail.com",
+         "password":"virat@5360",
+         "expected":"failure"
+    },
+    {
+        "fullname":"Virat Kholi",
+         "email":"virat@gmail.com",
+         "password":"Virat5360",
+         "expected":"failure"
+    },
+    {
+        "fullname":"Virat Kholi",
+         "email":"virat@gmail.com",
+         "password":"virat@Kholi",
+         "expected":"failure"
+    },
+    {
+        "fullname":"Virat Kholi",
+         "email":"virat@kholi.",
+         "password":"Virat@5360",
+         "expected":"failure"
+    }
+
+
+]

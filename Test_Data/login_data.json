@@ -1,0 +1,32 @@
+[
+    {
+        "username": "mrunali@gmail.com",
+        "password": "Mrunali@53600",
+        "expected": "success"
+    },
+    {
+        "username": "mrunali@gmail.com",
+        "password": "Mrunali@5360",
+        "expected": "failure"
+    },
+    {
+        "username": "mrunalii@gmail.com",
+        "password": "Mrunali@5360",
+        "expected": "failure"
+    },
+    {
+        "username": "mrunalii@gmail.com",
+        "password": "Mrunali@536000",
+        "expected": "failure"
+    },
+    {
+        "username": "mrunali@gmail.com",
+        "password": "",
+        "expected": "failure"
+    },
+    {
+        "username": "",
+        "password": "Mrunali@536000",
+        "expected": "failure"
+    }
+]

@@ -507,3 +507,175 @@
 12/21/2026 11:08:08 PM: WARNING: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=63860): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/6e74cfd1cdcf3861fbd342bc90e419a6
 12/21/2026 11:08:12 PM: INFO: ====== WebDriver manager ======
 12/21/2026 11:08:13 PM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.112\chromedriver-win64/chromedriver.exe] found in cache by browser version
+12/24/2026 10:05:25 PM: INFO: ====== WebDriver manager ======
+12/24/2026 10:05:27 PM: INFO: Get LATEST chromedriver version for google-chrome
+12/24/2026 10:05:28 PM: INFO: Get LATEST chromedriver version for google-chrome
+12/24/2026 10:05:28 PM: INFO: WebDriver version 159.0.8154.112 selected
+12/24/2026 10:05:28 PM: INFO: Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.112/win64/chromedriver-win64.zip
+12/24/2026 10:05:28 PM: INFO: About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.112/win64/chromedriver-win64.zip
+12/24/2026 10:05:29 PM: INFO: Driver downloading response is 200
+12/24/2026 10:05:32 PM: INFO: Driver has been saved in cache [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.112]
+12/24/2026 10:05:34 PM: INFO: ----Application Launched-----
+12/24/2026 10:05:38 PM: INFO: ---Click on login button-----
+12/24/2026 10:05:41 PM: INFO: ----Entering login credentials----
+12/24/2026 10:05:41 PM: INFO: Username: mrunali@gmail.com
+12/24/2026 10:05:41 PM: INFO: Entering password
+12/24/2026 10:05:46 PM: INFO: ----Checking login result----
+12/24/2026 10:05:49 PM: INFO: ====== WebDriver manager ======
+12/24/2026 10:05:49 PM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.112\chromedriver-win64/chromedriver.exe] found in cache by browser version
+12/24/2026 10:05:51 PM: INFO: ----Application Launched-----
+12/24/2026 10:05:54 PM: INFO: ---Click on login button-----
+12/24/2026 10:05:56 PM: INFO: ----Entering login credentials----
+12/24/2026 10:05:56 PM: INFO: Username: mrunali@gmail.com
+12/24/2026 10:05:56 PM: INFO: Entering password
+12/24/2026 10:06:01 PM: INFO: ----Checking login result----
+12/24/2026 10:06:04 PM: INFO: ====== WebDriver manager ======
+12/24/2026 10:06:04 PM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.112\chromedriver-win64/chromedriver.exe] found in cache by browser version
+12/24/2026 10:06:06 PM: INFO: ----Application Launched-----
+12/24/2026 10:06:09 PM: INFO: ---Click on login button-----
+12/24/2026 10:06:11 PM: INFO: ----Entering login credentials----
+12/24/2026 10:06:11 PM: INFO: Username: mrunalii@gmail.com
+12/24/2026 10:06:11 PM: INFO: Entering password
+12/24/2026 10:06:16 PM: INFO: ----Checking login result----
+12/24/2026 10:06:19 PM: INFO: ====== WebDriver manager ======
+12/24/2026 10:06:19 PM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.112\chromedriver-win64/chromedriver.exe] found in cache by browser version
+12/24/2026 10:06:20 PM: INFO: ----Application Launched-----
+12/24/2026 10:06:23 PM: INFO: ---Click on login button-----
+12/24/2026 10:06:25 PM: INFO: ----Entering login credentials----
+12/24/2026 10:06:25 PM: INFO: Username: mrunalii@gmail.com
+12/24/2026 10:06:25 PM: INFO: Entering password
+12/24/2026 10:06:30 PM: INFO: ----Checking login result----
+12/24/2026 10:06:32 PM: INFO: ====== WebDriver manager ======
+12/24/2026 10:06:33 PM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.112\chromedriver-win64/chromedriver.exe] found in cache by browser version
+12/24/2026 10:06:34 PM: INFO: ----Application Launched-----
+12/24/2026 10:06:37 PM: INFO: ---Click on login button-----
+12/24/2026 10:06:39 PM: INFO: ----Entering login credentials----
+12/24/2026 10:06:39 PM: INFO: Username: mrunali@gmail.com
+12/24/2026 10:06:39 PM: INFO: Entering password
+12/24/2026 10:06:44 PM: INFO: ----Checking login result----
+12/24/2026 10:06:46 PM: INFO: ====== WebDriver manager ======
+12/24/2026 10:06:47 PM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.112\chromedriver-win64/chromedriver.exe] found in cache by browser version
+12/24/2026 10:06:48 PM: INFO: ----Application Launched-----
+12/24/2026 10:06:51 PM: INFO: ---Click on login button-----
+12/24/2026 10:06:53 PM: INFO: ----Entering login credentials----
+12/24/2026 10:06:53 PM: INFO: Username: 
+12/24/2026 10:06:53 PM: INFO: Entering password
+12/24/2026 10:06:58 PM: INFO: ----Checking login result----
+12/24/2026 10:07:51 PM: INFO: ====== WebDriver manager ======
+12/24/2026 10:07:52 PM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.112\chromedriver-win64/chromedriver.exe] found in cache by browser version
+12/24/2026 10:07:52 PM: INFO: ----Application Launched-----
+12/24/2026 10:07:55 PM: INFO: ---Click on login button-----
+12/24/2026 10:07:57 PM: INFO: ----Entering login credentials----
+12/24/2026 10:07:58 PM: INFO: Username: mrunali@gmail.com
+12/24/2026 10:07:58 PM: INFO: Entering password
+12/24/2026 10:08:03 PM: INFO: ----Checking login result----
+12/24/2026 10:08:05 PM: INFO: ====== WebDriver manager ======
+12/24/2026 10:08:06 PM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.112\chromedriver-win64/chromedriver.exe] found in cache by browser version
+12/24/2026 10:10:02 PM: INFO: ====== WebDriver manager ======
+12/24/2026 10:10:02 PM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.112\chromedriver-win64/chromedriver.exe] found in cache by browser version
+12/24/2026 10:10:03 PM: INFO: ----Application Launched-----
+12/24/2026 10:10:07 PM: INFO: ---Click on login button-----
+12/24/2026 10:10:09 PM: INFO: ----Entering login credentials----
+12/24/2026 10:10:09 PM: INFO: Username: mrunali@gmail.com
+12/24/2026 10:10:09 PM: INFO: Entering password
+12/24/2026 10:10:14 PM: INFO: ----Checking login result----
+12/24/2026 10:10:14 PM: INFO: ----Login successful----
+12/24/2026 10:10:17 PM: INFO: ====== WebDriver manager ======
+12/24/2026 10:10:18 PM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.112\chromedriver-win64/chromedriver.exe] found in cache by browser version
+12/24/2026 10:10:18 PM: INFO: ----Application Launched-----
+12/24/2026 10:10:21 PM: INFO: ---Click on login button-----
+12/24/2026 10:10:23 PM: INFO: ----Entering login credentials----
+12/24/2026 10:10:23 PM: INFO: Username: mrunali@gmail.com
+12/24/2026 10:10:23 PM: INFO: Entering password
+12/24/2026 10:10:29 PM: INFO: ----Checking login result----
+12/24/2026 10:10:29 PM: INFO: ----Invalid login rejected----
+12/24/2026 10:10:31 PM: INFO: ====== WebDriver manager ======
+12/24/2026 10:10:31 PM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.112\chromedriver-win64/chromedriver.exe] found in cache by browser version
+12/24/2026 10:10:33 PM: INFO: ----Application Launched-----
+12/24/2026 10:10:36 PM: INFO: ---Click on login button-----
+12/24/2026 10:10:38 PM: INFO: ----Entering login credentials----
+12/24/2026 10:10:38 PM: INFO: Username: mrunalii@gmail.com
+12/24/2026 10:10:38 PM: INFO: Entering password
+12/24/2026 10:10:43 PM: INFO: ----Checking login result----
+12/24/2026 10:10:43 PM: INFO: ----Invalid login rejected----
+12/24/2026 10:10:45 PM: INFO: ====== WebDriver manager ======
+12/24/2026 10:10:46 PM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.112\chromedriver-win64/chromedriver.exe] found in cache by browser version
+12/24/2026 10:10:47 PM: INFO: ----Application Launched-----
+12/24/2026 10:10:50 PM: INFO: ---Click on login button-----
+12/24/2026 10:10:52 PM: INFO: ----Entering login credentials----
+12/24/2026 10:10:52 PM: INFO: Username: mrunalii@gmail.com
+12/24/2026 10:10:52 PM: INFO: Entering password
+12/24/2026 10:10:57 PM: INFO: ----Checking login result----
+12/24/2026 10:10:57 PM: INFO: ----Invalid login rejected----
+12/24/2026 10:10:59 PM: INFO: ====== WebDriver manager ======
+12/24/2026 10:11:00 PM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.112\chromedriver-win64/chromedriver.exe] found in cache by browser version
+12/24/2026 10:11:01 PM: INFO: ----Application Launched-----
+12/24/2026 10:11:04 PM: INFO: ---Click on login button-----
+12/24/2026 10:11:06 PM: INFO: ----Entering login credentials----
+12/24/2026 10:11:06 PM: INFO: Username: mrunali@gmail.com
+12/24/2026 10:11:06 PM: INFO: Entering password
+12/24/2026 10:11:11 PM: INFO: ----Checking login result----
+12/24/2026 10:11:11 PM: INFO: ----Invalid login rejected----
+12/24/2026 10:11:14 PM: INFO: ====== WebDriver manager ======
+12/24/2026 10:11:15 PM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.112\chromedriver-win64/chromedriver.exe] found in cache by browser version
+12/24/2026 10:11:16 PM: INFO: ----Application Launched-----
+12/24/2026 10:11:19 PM: INFO: ---Click on login button-----
+12/24/2026 10:11:21 PM: INFO: ----Entering login credentials----
+12/24/2026 10:11:21 PM: INFO: Username: 
+12/24/2026 10:11:21 PM: INFO: Entering password
+12/24/2026 10:11:26 PM: INFO: ----Checking login result----
+12/24/2026 10:11:26 PM: INFO: ----Invalid login rejected----
+12/24/2026 10:29:25 PM: INFO: ====== WebDriver manager ======
+12/24/2026 10:29:26 PM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.112\chromedriver-win64/chromedriver.exe] found in cache by browser version
+12/24/2026 10:29:27 PM: INFO: ----Application Launched-----
+12/24/2026 10:29:31 PM: INFO: ---Click on login button-----
+12/24/2026 10:29:33 PM: INFO: ----Entering login credentials----
+12/24/2026 10:29:33 PM: INFO: Username: mrunali@gmail.com
+12/24/2026 10:29:33 PM: INFO: Entering password
+12/24/2026 10:29:38 PM: INFO: ----Checking login result----
+12/24/2026 10:29:38 PM: INFO: ----Login successful----
+12/24/2026 10:29:41 PM: INFO: ====== WebDriver manager ======
+12/24/2026 10:29:41 PM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.112\chromedriver-win64/chromedriver.exe] found in cache by browser version
+12/24/2026 10:29:42 PM: INFO: ----Application Launched-----
+12/24/2026 10:29:45 PM: INFO: ---Click on login button-----
+12/24/2026 10:29:47 PM: INFO: ----Entering login credentials----
+12/24/2026 10:29:47 PM: INFO: Username: mrunali@gmail.com
+12/24/2026 10:29:47 PM: INFO: Entering password
+12/24/2026 10:29:52 PM: INFO: ----Checking login result----
+12/24/2026 10:29:52 PM: INFO: ----Invalid login rejected----
+12/24/2026 10:29:55 PM: INFO: ====== WebDriver manager ======
+12/24/2026 10:29:55 PM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.112\chromedriver-win64/chromedriver.exe] found in cache by browser version
+12/24/2026 10:29:56 PM: INFO: ----Application Launched-----
+12/24/2026 10:29:59 PM: INFO: ---Click on login button-----
+12/24/2026 10:30:01 PM: INFO: ----Entering login credentials----
+12/24/2026 10:30:02 PM: INFO: Username: mrunalii@gmail.com
+12/24/2026 10:30:02 PM: INFO: Entering password
+12/24/2026 10:30:07 PM: INFO: ----Checking login result----
+12/24/2026 10:30:07 PM: INFO: ----Invalid login rejected----
+12/24/2026 10:30:10 PM: INFO: ====== WebDriver manager ======
+12/24/2026 10:30:10 PM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.112\chromedriver-win64/chromedriver.exe] found in cache by browser version
+12/24/2026 10:30:11 PM: INFO: ----Application Launched-----
+12/24/2026 10:30:14 PM: INFO: ---Click on login button-----
+12/24/2026 10:30:16 PM: INFO: ----Entering login credentials----
+12/24/2026 10:30:16 PM: INFO: Username: mrunalii@gmail.com
+12/24/2026 10:30:16 PM: INFO: Entering password
+12/24/2026 10:30:21 PM: INFO: ----Checking login result----
+12/24/2026 10:30:21 PM: INFO: ----Invalid login rejected----
+12/24/2026 10:30:24 PM: INFO: ====== WebDriver manager ======
+12/24/2026 10:30:24 PM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.112\chromedriver-win64/chromedriver.exe] found in cache by browser version
+12/24/2026 10:30:25 PM: INFO: ----Application Launched-----
+12/24/2026 10:30:28 PM: INFO: ---Click on login button-----
+12/24/2026 10:30:30 PM: INFO: ----Entering login credentials----
+12/24/2026 10:30:30 PM: INFO: Username: mrunali@gmail.com
+12/24/2026 10:30:30 PM: INFO: Entering password
+12/24/2026 10:30:35 PM: INFO: ----Checking login result----
+12/24/2026 10:30:35 PM: INFO: ----Invalid login rejected----
+12/24/2026 10:30:39 PM: INFO: ====== WebDriver manager ======
+12/24/2026 10:30:39 PM: INFO: Driver [C:\Users\rushi\.wdm\drivers\chromedriver\win64\159.0.8154.112\chromedriver-win64/chromedriver.exe] found in cache by browser version
+12/24/2026 10:30:40 PM: INFO: ----Application Launched-----
+12/24/2026 10:30:43 PM: INFO: ---Click on login button-----
+12/24/2026 10:30:45 PM: INFO: ----Entering login credentials----
+12/24/2026 10:30:45 PM: INFO: Username: 
+12/24/2026 10:30:45 PM: INFO: Entering password
+12/24/2026 10:30:50 PM: INFO: ----Checking login result----
+12/24/2026 10:30:51 PM: INFO: ----Invalid login rejected----
