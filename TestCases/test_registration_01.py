@@ -2,14 +2,14 @@ import pytest
 import time 
 from TestObjectModel.HomePage import Home
 from TestObjectModel.RegistrationPage import Register
-from Utilities.Read_Json_2 import ReadJson_registerData
+from Utilities.ReadJson import ReadJson
 from Utilities.readProperties import ReadConfig
 
 
 class Test_register:
     
     baseurl=ReadConfig.get_baseurl()
-    test_data=ReadJson_registerData.read_json()
+    test_data=ReadJson.read_json()
     
     @pytest.mark.parametrize("data",test_data,ids=["TC_01: Register with empty fullname",
                                                    "TC_02 : Register with empty emial",
