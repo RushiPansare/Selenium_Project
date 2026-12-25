@@ -34,6 +34,15 @@ class ReadJson:
         
         return data 
     
+    @staticmethod
+    def read_addproduct_json():
+            file=open(r"C:\Users\rushi\Desktop\Selenium_Project\Test_Data\addproduct_data.json","r")
+            data=json.load(file)
+            file.close()
+            
+            return data 
+        
+    
     
     
     

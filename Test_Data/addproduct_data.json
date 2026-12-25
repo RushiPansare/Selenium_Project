@@ -1,0 +1,39 @@
+[
+    {
+        "fruitname":"mango",
+        "description":"sweet",
+        "price":"50",
+        "discount":"5",
+        "stock":"",
+        "path":"C:/Users/rushi/Downloads/jamun-BxS9JyBj.png",
+        "expected":"failure"
+    },
+    {
+       "fruitname":"mango",
+        "description":"",
+        "price":"50",
+        "discount":"5",
+        "stock":"20",
+        "path":"C:/Users/rushi/Downloads/jamun-BxS9JyBj.png",
+        "expected":"failure" 
+    },
+    
+    {
+        "fruitname":"mango",
+        "description":"sweet",
+        "price":"",
+        "discount":"5",
+        "stock":"100",
+         "path":"C:/Users/rushi/Downloads/jamun-BxS9JyBj.png",
+        "expected":"failure"
+    },
+    {
+        "fruitname":"",
+        "description":"sweet",
+        "price":"50",
+        "discount":"5",
+        "stock":"100",
+         "path":"C:/Users/rushi/Downloads/jamun-BxS9JyBj.png",
+        "expected":"failure"
+    }
+]

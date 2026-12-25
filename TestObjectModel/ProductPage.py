@@ -1,5 +1,6 @@
 from selenium import webdriver 
 from selenium.webdriver.common.by  import By 
+import time 
 
 
 class ProductPage:
@@ -32,11 +33,13 @@ class ProductPage:
         
     def enter_fruit_details(self,fruitname,descr,price,disc,stock, filepath):
         self.driver.find_element(By.XPATH,self.fruitname_txt_xpath).send_keys(fruitname)
+        time.sleep(1)
         self.driver.find_element(By.NAME,self.descriptio_name).send_keys(descr)
         self.driver.find_element(By.XPATH,self.price_butt_xpath).send_keys(price)
         self.driver.find_element(By.NAME,self.discountper_name).send_keys(disc)
         self.driver.find_element(By.NAME,self.stock_input_name).send_keys(stock)
         self.driver.find_element(By.XPATH,self.imgfile_xpath).send_keys(filepath)
+        time.sleep(2)
         self.driver.find_element(By.XPATH,self.save_butt_xpath).click()
         
     def go_to_deshboard_page(self):
@@ -49,6 +52,13 @@ class ProductPage:
         except:
             return None 
     
+    def confirm_fruit_notadded2(self):
+        try:
+            self.mess=self.driver.find_element(By.XPATH,self.save_butt_xpath).text 
+            print(self.mess)
+            return self.mess
+        except:
+            return None  
         
        
 
