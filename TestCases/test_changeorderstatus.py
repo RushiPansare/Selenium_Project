@@ -7,7 +7,7 @@ from TestObjectModel.Orderstatus import Orderstatus
 from Utilities.readProperties import ReadConfig
 from Utilities.customLogger import LogGen
 
-class Test_orderstatus:
+class Test_Orderstatus:
     
     
     baseurl=ReadConfig.get_baseurl()
