@@ -16,26 +16,27 @@ pipeline {
             }
         }
 
-       
+
 stage('Setup Python') {
     steps {
-        echo 'Creating Python virtual environment'
+        echo 'Removing old virtual environment'
+
+        bat 'if exist venv rmdir /s /q venv'
+
+        echo 'Creating fresh virtual environment'
 
         bat 'python -m venv venv'
 
-        echo 'Repairing pip'
+        echo 'Checking pip version'
 
-        bat 'venv\\Scripts\\python.exe -m ensurepip --upgrade'
-
-        echo 'Upgrading pip'
-
-        bat 'venv\\Scripts\\python.exe -m pip install --no-cache-dir --upgrade pip'
+        bat 'venv\\Scripts\\python.exe -m pip --version'
 
         echo 'Installing project dependencies'
 
         bat 'venv\\Scripts\\python.exe -m pip install -r requirements.txt'
     }
 }
+
 
 
         stage('Run Selenium Tests') {
