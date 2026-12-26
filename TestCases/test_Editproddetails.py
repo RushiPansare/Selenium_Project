@@ -7,7 +7,7 @@ from TestObjectModel.EditProdDetails import EditProdDetails
 from Utilities.readProperties import ReadConfig
 import random
 
-class Test_editproddet:
+class Test_Editproddet:
     
     baseurl=ReadConfig.get_baseurl()
     email=ReadConfig.get_admin_emial()
